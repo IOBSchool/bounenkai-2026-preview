@@ -9,7 +9,7 @@
   ■ 確認用のため noindex。本番版では下の robots の1行を外す（← ここ）
   ■ 【確認待ち・掲載案】の文には data-pending="1" を付けてある。URLに ?preview=1 を付けたときだけ右上に黄色の「確認待ち」タグが出る。
        確認が取れたら、その要素の data-pending 属性を消すだけでよい（タグ用CSSは .preview [data-pending] だけ）。
-  ■ h1：既定＝本案／?fv=2＝別案A（確認待ち）／?fv=3＝別案B。計測にも fv を載せる。
+  ■ h1：既定＝案3「温かい飲みものを片手に、仲間と2027年のことを考えてみませんか？」（2026-12-02 本人が選択・横山GPT作）／?fv=4＝前の本案（もし、冬の夜…）／?fv=5＝案1（2027年の始まりは、2026年12月から。）／?fv=6＝案2（どんな一年を過ごしたいですか？）／?fv=2・3＝前の別案A・B。計測にも fv を載せる。
   ■ 計測：view / cta（hero・mid・apply・sticky）/ form_start / scroll25〜90。?src=○○で流入元。自分の確認は ?src=me。
   ■ GAS_URL が空の間は何も送信しない（申込は「（準備中）」と出るだけ）。URLを入れる前に wn_track / wn_apply の受け口を作ること。
   ■ お礼画面の見た目の確認：?preview=1&thanks=1
@@ -289,7 +289,7 @@
   <div class="bokeh" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="in">
     <div class="h1wrap" id="h1wrap">
-      <h1 id="fvH1"><span class="ln">もし、冬の夜、</span><span class="ln">おうちで温かいものを</span><span class="ln">飲みながら、</span><span class="ln"><span class="hl-d">肩の力を抜いて</span></span><span class="ln">仲間と過ごせたら？</span></h1>
+      <h1 id="fvH1"><span class="ln">温かい飲みものを</span><span class="ln">片手に、<span class="hl-d">仲間と</span></span><span class="ln">2027年のことを</span><span class="ln">考えてみませんか？</span></h1>
     </div>
     <div class="dcard">
       <span class="ev"><span>オーガニックの学校IOB</span> <span>冬の忘年会</span></span>
@@ -304,6 +304,9 @@
   </div>
 </header>
 <!-- h1 の別案（?fv=2 / ?fv=3）：JSで差し替える -->
+<template id="fvT4"><span class="ln">もし、冬の夜、</span><span class="ln">おうちで温かいものを</span><span class="ln">飲みながら、</span><span class="ln"><span class="hl-d">肩の力を抜いて</span></span><span class="ln">仲間と過ごせたら？</span></template>
+<template id="fvT5"><span class="ln">2027年の始まりは、</span><span class="ln"><span class="hl-d">2026年12月</span>から。</span></template>
+<template id="fvT6"><span class="ln">2027年、あなたは</span><span class="ln">どんな一年を</span><span class="ln">過ごしたいですか？</span></template>
 <template id="fvT2"><span class="ln">自分から話したいことが</span><span class="ln">なくても、</span><span class="ln">仲間のエネルギーに</span><span class="ln"><span class="hl-d">少し触れられる</span></span><span class="ln">時間があったら？</span></template>
 <template id="fvT3"><span class="ln">仲間が今</span><span class="ln">どうしているのかを</span><span class="ln">聞きながら、</span><span class="ln"><span class="hl-d">懐かしい時間を</span></span><span class="ln">思い出す</span><span class="ln">冬のひとときを。</span></template>
 
